@@ -59,16 +59,23 @@
 
 .shop__grid {
     display: grid;
-    grid-template: 400px 400px / 840px 840px;
+    grid-template: 400px 400px / auto;
     gap: 24px;
 }
 
 .big {
-    grid-area: 2 / 2 / 1 / 2;
+    grid-area: 1 / 2 / span 2 / span 1;
 }
 
 .shop__grid-block {
     position: relative;
+    max-width: 840px;
+    width: 100%;
+}
+
+.shop__grid-img {
+    width: 100%;
+    height: 100%;
 }
 
 .shop__grid-discount {
@@ -94,7 +101,7 @@
     left: 24px;
     font-family: var(--ff);
     font-weight: 400;
-    font-size: 24px;
+    font-size: clamp(0.625rem, 0.45rem + 0.88vw, 1.5rem);
     text-transform: uppercase;
     color: var(--white);
 }
@@ -108,7 +115,7 @@
     gap: 10px;
     font-family: var(--ff);
     font-weight: 400;
-    font-size: 16px;
+    font-size: clamp(0.5rem, 0.4rem + 0.5vw, 1rem);
     text-transform: uppercase;
     color: var(--white);
 }
@@ -119,7 +126,54 @@
     left: 24px;
     font-family: var(--ff);
     font-weight: 400;
-    font-size: 24px;
+    font-size: clamp(0.625rem, 0.45rem + 0.88vw, 1.5rem);
     text-transform: uppercase;
     color: var(--white);
+}
+
+@media screen and (max-width: 1720px) {
+    .shop__grid {
+        grid-template: auto / auto
+    }
+
+    .shop__grid-img {
+        max-width: auto;
+        max-height: auto;
+    }
+}
+
+@media screen and (max-width: 1230px) {
+    .shop__grid {
+        grid-template: auto / auto
+    }
+
+    .big {
+        grid-area: 3 / 1 / 1 / 1
+    }
+}
+
+@media screen and (max-width: 540px) {
+    .shop__grid-discount {
+        width: 100px;
+        height: 50px;
+        font-size: 20px;
+    }
+}
+
+@media screen and (max-width: 440px) {
+    .shop__grid-discount {
+        width: 70px;
+        height: 35px;
+        font-size: 16px;
+    }
+
+    .shop__grid-price {
+        left: auto;
+        right: 24px;
+    }
+
+    .shop__grid-desc {
+        top: auto;
+        bottom: 24px;
+    }
 }
