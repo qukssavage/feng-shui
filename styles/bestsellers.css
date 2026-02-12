@@ -26,7 +26,8 @@
 .bestsellers__title::after {
     content: "";
     position: absolute;
-    width: 144px;
+    max-width: 144px;
+    width: 100%;
     height: 2px;
     top: 50%;
     left: 250px;
@@ -165,4 +166,93 @@
     color: var(--black);
     text-align: center;
     padding: 26px;
+}
+
+@media screen and (max-width: 1720px) {
+
+    .bestsellers__grid {
+        grid-template: repeat(3, auto) / repeat(3, auto);
+    }
+
+    .bestsellers__grid-img {
+        max-width: auto;
+        max-height: auto;
+    }
+
+    .bestsellers__top,
+    .bestsellers__desc {
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .bestsellers__title::after {
+        max-width: 100%;
+        top: auto;
+        left: 50%;
+        bottom: -50%;
+        transform: translateX(-50%);
+    }
+}
+
+@media screen and (max-width: 1600px) {
+    .bestsellers__grid {
+        grid-template: auto auto / auto auto;
+        justify-content: center;
+    }
+}
+
+@media screen and (max-width: 1280px) {
+    .bestsellers__grid {
+        grid-template: repeat(2, auto) / repeat(2, auto);
+    }
+
+    .bestsellers__grid-img {
+        max-width: auto;
+        max-height: auto;
+    }
+}
+
+@media screen and (max-width: 840px) {
+    .bestsellers__grid {
+        grid-template: repeat(2, auto) / auto
+    }
+}
+
+@media screen and (max-width: 420px) {
+    .bestsellers__title::after {
+        max-width: auto;
+    }
+
+    .bestsellers__grid-discount {
+        width: 100px;
+        height: 50px;
+        font-size: 22px;
+        top: 18px;
+        left: 18px;
+    }
+
+    .bestsellers__grid-icons {
+        top: 18px;
+        right: 18px;
+        gap: 10px;
+    }
+
+    .bestsellers__grid-icons_link {
+        width: 50px;
+        height: 50px;
+    }
+
+    .bestsellers__grid-link {
+        width: 180px;
+        height: 65px;
+        padding: 20px;
+    }
+
+    .bestsellers__grid-title,
+    .bestsellers__grid-desc,
+    .bestsellers__grid-price,
+    .bestsellers__grid-link {
+        left: 18px;
+    }
 }

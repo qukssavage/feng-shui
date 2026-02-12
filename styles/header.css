@@ -61,7 +61,7 @@
 }
 
 .banner {
-    flex: 2 0 auto;  
+    flex: 2 0 auto;
 }
 
 .banner__wrap {
@@ -111,6 +111,15 @@
     color: #EEEEEE;
 }
 
+@media screen and (max-width: 1720px) {
+    .banner__wrap,
+    .banner__content {
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+}
+
 @media screen and (max-width: 1100px) {
     .header {
         height: auto;
@@ -131,7 +140,7 @@
         flex-direction: column;
         gap: 30px;
     }
-    
+
     .banner__link {
         max-width: 230px;
         padding: 20px;

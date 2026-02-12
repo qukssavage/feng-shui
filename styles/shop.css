@@ -100,7 +100,7 @@
     left: 24px;
     font-family: var(--ff);
     font-weight: 400;
-    font-size: clamp(0.625rem, 0.45rem + 0.88vw, 1.5rem);
+    font-size: 24px;
     text-transform: uppercase;
     color: var(--white);
 }
@@ -114,7 +114,7 @@
     gap: 10px;
     font-family: var(--ff);
     font-weight: 400;
-    font-size: clamp(0.5rem, 0.4rem + 0.5vw, 1rem);
+    font-size: 16px;
     text-transform: uppercase;
     color: var(--white);
 }
@@ -125,7 +125,7 @@
     left: 24px;
     font-family: var(--ff);
     font-weight: 400;
-    font-size: clamp(0.625rem, 0.45rem + 0.88vw, 1.5rem);
+    font-size: 24px;
     text-transform: uppercase;
     color: var(--white);
 }
@@ -139,15 +139,46 @@
         max-width: auto;
         max-height: auto;
     }
+
+    .shop__top,
+    .shop__desc {
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .shop__title::after {
+        max-width: 100%;
+        top: auto;
+        left: 50%;
+        bottom: -50%;
+        transform: translateX(-50%);
+    }
 }
 
 @media screen and (max-width: 1230px) {
     .shop__grid {
-        grid-template: auto / auto
+        grid-template: auto / auto;
+        justify-content: center;
     }
 
     .big {
         grid-area: 3 / 1 / 1 / 1
+    }
+}
+
+@media screen and (max-width: 700px) {
+    .shop__grid-title {
+        bottom: 86px;
+    }
+
+    .shop__grid-price {
+        left: auto;
+        right: 24px;
+    }
+
+    .shop__grid-desc {
+        bottom: 24px;
     }
 }
 
@@ -156,6 +187,18 @@
         width: 100px;
         height: 50px;
         font-size: 20px;
+    }
+
+    .shop__grid-title {
+        font-size: 18px;
+    }
+
+    .shop__grid-desc {
+        font-size: 12px;
+    }
+
+    .shop__grid-price {
+        font-size: 18px;
     }
 }
 
@@ -166,13 +209,29 @@
         font-size: 16px;
     }
 
-    .shop__grid-price {
-        left: auto;
-        right: 24px;
+    .shop__grid-title {
+        font-size: 15px;
+        bottom: 63px;
     }
 
     .shop__grid-desc {
-        top: auto;
-        bottom: 24px;
+        font-size: 10px;
+        bottom: 18px;
+        gap: 8px;
+    }
+
+    .shop__grid-price {
+        font-size: 15px;
+        bottom: 18px;
+    }
+}
+
+@media screen and (max-width: 360px) {
+    .shop__grid-title {
+        bottom: 57px;
+    }
+
+    .shop__grid-desc {
+        gap: 5px;
     }
 }
