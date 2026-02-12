@@ -43,9 +43,21 @@
     gap: 62px;
 }
 
-.header__nav-icon {
+.header__nav-icons_link {
     width: 24px;
     height: 24px;
+}
+
+.icon__hover {
+    transition: 0.3;
+}
+
+.icon__hover:hover path {
+    fill: var(--black);
+}
+
+.header__nav-icon:hover {
+    background: var(--black);
 }
 
 .banner {

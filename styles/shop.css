@@ -91,13 +91,12 @@
     font-family: var(--ff);
     font-weight: 400;
     font-size: 24px;
-    text-transform: uppercase;
     color: var(--white);
 }
 
 .shop__grid-title {
     position: absolute;
-    top: 50%;
+    bottom: 157px;
     left: 24px;
     font-family: var(--ff);
     font-weight: 400;
@@ -108,7 +107,7 @@
 
 .shop__grid-desc {
     position: absolute;
-    top: 65%;
+    bottom: 91px;
     left: 24px;
     display: flex;
     flex-direction: column;
