@@ -60,7 +60,7 @@
 
 .bestsellers__grid {
     display: grid;
-    grid-template: 800px 800px 800px / 552px 552px 552px;
+    grid-template: 800px 800px / 552px 552px 552px;
     gap: 24px;
 }
 
